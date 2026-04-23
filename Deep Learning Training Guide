@@ -21,9 +21,9 @@ This repository is designed to help you set up your environment for running deep
 ### 2. Create a Virtual Environment
 Open **Anaconda Prompt** and run:
 ```bash
-conda create -n your_env_name python=3.10 anaconda
+conda create -n [your_env_name] python=3.10 anaconda
 
-e.g..y
+e.g...
 conda create -n tf_gpu python=3.10 anaconda
 ```
 
@@ -31,14 +31,13 @@ conda create -n tf_gpu python=3.10 anaconda
 ``` bash
 conda activate your_env_nam
 ...
-
 e.g.. 
 conda activate tf_gpu
 
 
 ### 4. Install TensorFlow (Choose based on your setup)
 
-💻 With NVIDIA GPU Support (Recommended):
+💻 With NVIDIA GPU Support (Recommended) CUDA:
 ``` bash
 conda install -c conda-forge cudatoolkit=11.2 cudnn=8.1.0
 python -m pip install "tensorflow<2.11"
@@ -54,7 +53,6 @@ python -m pip install "tensorflow<2.11"
 ``` bash
 pip install -r requirements.txt
 
-
 e.g...
 ## manual installation
 keras
@@ -66,7 +64,7 @@ pip install seaborn==0.13.2
 pip install scikit-learn==1.4.2
 pip install pydot==1.4.2
 pip install graphviz==0.16
-pi install opencv-python==4.9.0.80
+pip install opencv-python==4.9.0.80
 ```
 
 📂 Option 2: Specify the path to requirements.txt
