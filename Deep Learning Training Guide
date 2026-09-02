@@ -5,7 +5,8 @@ This repository is designed to help you set up your environment for running deep
 ---------------------------------------
 
 ## ✅ Requirements
-- Anaconda or Miniconda (Download from [Anaconda](https://www.anaconda.com/download/success))
+- Anaconda or Miniconda (Download from [Anaconda](https://www.anaconda.com/download/success)) 
+  :used to manage Python and R programming environments, install data science packages, and handle complex software dependencie
 - NVIDIA GPU (Optional, for acceleration)
 - VS Code (Recommended for running Notebooks)
 
@@ -29,7 +30,7 @@ conda create -n tf_gpu python=3.10 anaconda
 
 ### 3. Activate the Environment
 ``` bash
-conda activate your_env_nam
+conda activate your_env_name
 ...
 e.g.. 
 conda activate tf_gpu
